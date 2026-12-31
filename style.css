@@ -142,3 +142,8 @@ body{font-family:Inter,-apple-system,"Segoe UI",sans-serif}
 :root{--bg:#08090c;--surface:#111318;--border:#252832;--accent:#ff7a1a}
 .pillars article{transition:transform .25s,border-color .25s}
 .pillars article:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.25)}
+
+@font-face{font-family:Sheed;src:url(assets/Sheed-SemiBold.otf)}
+html[lang=fa] body{font-family:Sheed,Inter,sans-serif}
+html[lang=fa] h1,html[lang=fa] h2,html[lang=fa] h3{font-family:Sheed,sans-serif;line-height:1.35}
+.lang-btn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font-family:Sheed}

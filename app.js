@@ -21,3 +21,9 @@ addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('[data
 
 navLinks.forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const t=document.querySelector(id);if(t){e.preventDefault();navLinks.forEach(x=>x.classList.toggle('active',x===a));t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',id)}}));
 if(!document.querySelector('.nav nav a.active'))navLinks[0]?.classList.add('active');
+
+const faMap={'Your PC.':'کامپیوتر تو.','More than a PC.':'بیشتر از یک کامپیوتر.','Download for Windows':'دانلود برای ویندوز','Download':'دانلود','Overview':'نمای کلی','Features':'قابلیت‌ها','Store':'فروشگاه','Performance':'عملکرد','Download manager':'دانلود منیجر','FAQ':'پرسش‌ها','See it working.':'ببین چطور کار می‌کند.','Welcome home.':'خوش آمدی به خانه.'};
+let faOn=false;const orig=new Map();
+document.getElementById('lang-btn')?.addEventListener('click',e=>{faOn=!faOn;document.documentElement.lang=faOn?'fa':'en';document.documentElement.dir=faOn?'rtl':'ltr';e.target.textContent=faOn?'English':'فارسی';
+document.querySelectorAll('h1,h2,h3,a,p,button').forEach(el=>{if(el.children.length===0){const t=el.textContent.trim();if(faOn&&faMap[t]){orig.set(el,el.textContent);el.textContent=faMap[t]}else if(!faOn&&orig.has(el))el.textContent=orig.get(el)}});
+const h1=document.querySelector('h1');if(h1)h1.innerHTML=faOn?'کامپیوتر تو.<br>بیشتر از یک کامپیوتر.':'Your PC.<br>More than a PC.';});
