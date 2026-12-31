@@ -151,3 +151,5 @@ html[dir=rtl] body,html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=r
 html[dir=rtl] .cta,html[dir=rtl] .cards,html[dir=rtl] .pillars{direction:rtl}
 html[dir=rtl] *{text-align:right!important}
 html[dir=rtl] .hero,html[dir=rtl] .hero *{text-align:right!important}
+html[dir=rtl] h2,html[dir=rtl] h3{max-width:100%;overflow-wrap:break-word}
+body{overflow-x:hidden}
