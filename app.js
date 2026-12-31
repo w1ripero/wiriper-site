@@ -27,3 +27,18 @@ let faOn=false;const orig=new Map();
 document.getElementById('lang-btn')?.addEventListener('click',e=>{faOn=!faOn;document.documentElement.lang=faOn?'fa':'en';document.documentElement.dir=faOn?'rtl':'ltr';e.target.textContent=faOn?'English':'پارسی';
 const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode()){const t=n.textContent.trim();if(faOn&&faMap[t]){orig.set(n,n.textContent);n.textContent=n.textContent.replace(t,faMap[t])}else if(!faOn&&orig.has(n))n.textContent=orig.get(n)}
 const h1=document.querySelector('h1');if(h1)h1.innerHTML=faOn?'کامپیوتر تو.<br>بیشتر از یک کامپیوتر.':'Your PC.<br>More than a PC.';});
+const faRules=[
+['cinematic welcome','خوش‌آمدگویی سینمایی به ۱۷ زبان، نام و آواتارت؛ بعد مستقیم وارد خانه می‌شوی. بدون هزارتوی دسکتاپ. دسکتاپ ویندوزت همیشه یک قدم آن‌طرف‌تر است.'],
+['scans Steam','WIRIPER به‌صورت خودکار Steam و Epic و Xbox و GOG و پوشه‌هایت را اسکن می‌کند و پوستر، جزئیات و زمان بازی را یکجا می‌آورد.'],
+['Free-to-keep','بازی‌های رایگان ماندگار، تخفیف‌ها، انتشارهای آینده، لیست آرزو و اخبار بازی؛ فقط از منابع رسمی و مجاز، با وضعیت صادقانه.'],
+['Launch presets','پیش‌تنظیم اجرا، حالت بازی و تنظیم کارت گرافیک؛ به‌همراه گزارش ریتم فریم از اندازه‌گیری واقعی. هرگز عدد FPS ساختگی نیست.'],
+['optimizer where','بهینه‌سازی که هر تغییرش ثبت و قابل برگشت است، گزارش کرش، گاوصندوق سیو و آپدیت امضاشده با بازگشت. Defender و فایروال و آپدیت ویندوز هرگز دست نمی‌خورند.'],
+['Multi-connection downloads','دانلود چنداتصالی با ادامه، صف، زمان‌بندی، محدودیت سرعت هنگام بازی، تأیید چک‌سام و نصب آرشیو. در توسعه است و در بتای فعلی نیست.'],
+['Segmented parallel','دانلود موازی تکه‌تکه، محدودیت اتصال هوشمند، تا ۳۲ اتصال برای هر فایل اگر سرور اجازه دهد. سرعت به سرور و شبکه و حافظه بستگی دارد و هرگز وعده داده نمی‌شود.'],
+['Engine phases','فازهای ۱ تا ۱۵ موتور پیاده و روی سیستم تست لینوکس آزمایش شده‌اند. تأیید ویندوز در انتظار است و هنوز در بتای عمومی نیست.'],
+['Real 44.4','فایل واقعی 44.4 MiB، هجده اجرا، با تأیید SHA-256. در آن مسیر شبکه ۴ اتصال سریع‌ترین بود و اتصال بیشتر کمکی نکرد. دانلود 1 GiB حدود 56 MiB حافظه گرفت و بازیابی بعد از بستن اجباری با هش تأیید شد.'],
+['Windows may warn','ویندوز ممکن است هشدار دهد چون بتا امضای دیجیتال ندارد. «More info» و بعد «Run anyway» را فقط برای فایلی انتخاب کن که هش آن مطابق است.'],
+['Launcher, Library','لانچر، کتابخانه، فروشگاه، موتور عملکرد، مراقبت کامپیوتر و شخصی‌سازی؛ امروز در بتا در دسترس‌اند. دانلود منیجر در توسعه است.'],
+['Built with Avalonia','ساخته‌شده با Avalonia و .NET. پوستر بازی‌ها و نام فروشگاه‌ها متعلق به صاحبانشان است و WIRIPER وابسته به آن‌ها نیست.']];
+const _origClick=document.getElementById('lang-btn');
+_origClick?.addEventListener('click',()=>{setTimeout(()=>{if(!faOn)return;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){for(const [k,v] of faRules){if(n.textContent.includes(k)){if(!orig.has(n))orig.set(n,n.textContent);n.textContent=v;break}}}} ,50)});
