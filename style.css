@@ -108,9 +108,7 @@ img{user-select:none}
 .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1120px,calc(100% - 24px));justify-content:flex-start;gap:14px;background:rgba(28,34,46,.55);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 14px;backdrop-filter:blur(24px) saturate(160%);box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18);font-size:14px}
 .nav nav{display:flex;gap:4px;background:rgba(255,255,255,.06);border-radius:999px;padding:4px}
 .nav nav a{padding:8px 16px;border-radius:999px;color:#e8ecf4}
-.nav nav a:first-child{background:#f5f5f7;color:#111;font-weight:600}
 .nav nav a:hover{background:rgba(255,255,255,.14);color:#fff}
-.nav nav a:first-child:hover{background:#fff;color:#111}
 body{padding-top:76px}
 @media(max-width:860px){.nav{overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav nav{white-space:nowrap}}
 .nav{width:auto;max-width:calc(100% - 24px)}

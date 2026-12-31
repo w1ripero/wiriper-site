@@ -18,3 +18,6 @@ document.getElementById('send-pc')?.addEventListener('click',e=>{e.preventDefaul
 document.querySelector('#faq .cards article')?.classList.add('open');
 // Demo keyboard: Esc resets to Home
 addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('[data-demo="home"]')?.click()});
+
+navLinks.forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');const t=document.querySelector(id);if(t){e.preventDefault();navLinks.forEach(x=>x.classList.toggle('active',x===a));t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',id)}}));
+if(!document.querySelector('.nav nav a.active'))navLinks[0]?.classList.add('active');
