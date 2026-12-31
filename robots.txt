@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://w1ripero.github.io/wiriper-site/sitemap.xml
