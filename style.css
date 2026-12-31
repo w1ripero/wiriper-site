@@ -149,3 +149,5 @@ html[lang=fa] h1,html[lang=fa] h2,html[lang=fa] h3{font-family:Sheed,sans-serif;
 .lang-btn{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font-family:Sheed}
 html[dir=rtl] body,html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3,html[dir=rtl] p,html[dir=rtl] .eyebrow,html[dir=rtl] section,html[dir=rtl] article{text-align:right!important}
 html[dir=rtl] .cta,html[dir=rtl] .cards,html[dir=rtl] .pillars{direction:rtl}
+html[dir=rtl] *{text-align:right!important}
+html[dir=rtl] .hero,html[dir=rtl] .hero *{text-align:right!important}
