@@ -42,3 +42,5 @@ const faRules=[['CHANGELOG','تغییرات'],['What changed','چه چیزی ع�
 ['Built with Avalonia','ساخته‌شده با Avalonia و .NET. پوستر بازی‌ها و نام فروشگاه‌ها متعلق به صاحبانشان است و WIRIPER وابسته به آن‌ها نیست.']];
 const _origClick=document.getElementById('lang-btn');
 _origClick?.addEventListener('click',()=>{setTimeout(()=>{if(!faOn)return;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){for(const [k,v] of faRules){if(n.textContent.includes(k)){if(!orig.has(n))orig.set(n,n.textContent);n.textContent=v;break}}}} ,50)});
+try{if(localStorage.getItem('wiriper-lang')==='fa'&&!faOn)document.getElementById('lang-btn')?.click()}catch(e){}
+document.getElementById('lang-btn')?.addEventListener('click',()=>{try{localStorage.setItem('wiriper-lang',faOn?'fa':'en')}catch(e){}});
