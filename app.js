@@ -8,7 +8,7 @@ let last=0;function pad(){const g=navigator.getGamepads?.()[0];if(g&&Date.now()-
 const clock=document.getElementById('clock');const tick=()=>clock.textContent=new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});tick();setInterval(tick,30000);
 addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 document.querySelectorAll('#faq .cards article').forEach(a=>{a.style.cursor='pointer';a.addEventListener('click',()=>a.classList.toggle('open'))});
-document.getElementById('copy-sha')?.addEventListener('click',e=>{navigator.clipboard?.writeText('ffd09b3aef3693445d91f107373d203d9d0f47c2be6069c03187666a00022e03');e.target.textContent='Copied ✓'});
+document.getElementById('copy-sha')?.addEventListener('click',e=>{navigator.clipboard?.writeText('2fe0565f7a1a4c177b71ff8e72f11bbd7e0d34d114e7aa354f226de89bc4b7c9');e.target.textContent='Copied ✓'});
 document.querySelectorAll('.stats strong').forEach(el=>{const end=+el.textContent;if(!end)return;let v=0;const step=()=>{v+=Math.ceil(end/40);if(v>=end)v=end;el.textContent=v;if(v<end)requestAnimationFrame(step)};step()});
 const navLinks=[...document.querySelectorAll('.nav nav a')];
 const secObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-40% 0px -55% 0px'});
