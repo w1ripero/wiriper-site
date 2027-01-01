@@ -163,3 +163,4 @@ article{transition:transform .25s ease,border-color .25s ease}article:hover{tran
 html{scroll-behavior:smooth}
 img{max-width:100%;height:auto}
 a{color:#2997ff}
+button{cursor:pointer}
