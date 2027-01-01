@@ -153,3 +153,6 @@ html[dir=rtl] *{text-align:right!important}
 html[dir=rtl] .hero,html[dir=rtl] .hero *{text-align:right!important}
 html[dir=rtl] h2,html[dir=rtl] h3{max-width:100%;overflow-wrap:break-word}
 body{overflow-x:hidden}
+
+.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:16px;top:16px;z-index:99;background:#fff;color:#000;padding:10px 16px;border-radius:999px}
+:focus-visible{outline:2px solid #ff7a1a;outline-offset:3px}
