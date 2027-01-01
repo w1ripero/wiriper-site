@@ -157,3 +157,5 @@ body{overflow-x:hidden}
 .skip-link{position:absolute;left:-9999px}.skip-link:focus{left:16px;top:16px;z-index:99;background:#fff;color:#000;padding:10px 16px;border-radius:999px}
 :focus-visible{outline:2px solid #ff7a1a;outline-offset:3px}
 @media(max-width:640px){h1{font-size:44px!important}h2{font-size:34px!important}.cards{grid-template-columns:1fr!important}section{padding-left:20px!important;padding-right:20px!important}}
+article{transition:transform .25s ease,border-color .25s ease}article:hover{transform:translateY(-4px)}
+@media(prefers-reduced-motion:reduce){article{transition:none}article:hover{transform:none}}
