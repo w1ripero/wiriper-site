@@ -166,3 +166,4 @@ a{color:#2997ff}
 button{cursor:pointer}
 :focus-visible{outline:2px solid #ff7a1a;outline-offset:2px}
 footer{padding-bottom:40px}
+section{scroll-margin-top:96px}
