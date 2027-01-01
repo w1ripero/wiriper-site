@@ -44,3 +44,4 @@ const _origClick=document.getElementById('lang-btn');
 _origClick?.addEventListener('click',()=>{setTimeout(()=>{if(!faOn)return;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){for(const [k,v] of faRules){if(n.textContent.includes(k)){if(!orig.has(n))orig.set(n,n.textContent);n.textContent=v;break}}}} ,50)});
 try{if(localStorage.getItem('wiriper-lang')==='fa'&&!faOn)document.getElementById('lang-btn')?.click()}catch(e){}
 document.getElementById('lang-btn')?.addEventListener('click',()=>{try{localStorage.setItem('wiriper-lang',faOn?'fa':'en')}catch(e){}});
+const shareBtn=document.createElement('button');shareBtn.textContent='Share';shareBtn.className='lang-btn';shareBtn.onclick=()=>navigator.share?navigator.share({title:'WIRIPER',url:location.href}):navigator.clipboard?.writeText(location.href);document.querySelector('header')?.appendChild(shareBtn);
