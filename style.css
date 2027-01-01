@@ -167,3 +167,4 @@ button{cursor:pointer}
 :focus-visible{outline:2px solid #ff7a1a;outline-offset:2px}
 footer{padding-bottom:40px}
 section{scroll-margin-top:96px}
+h2{letter-spacing:-.02em}
