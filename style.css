@@ -159,3 +159,4 @@ body{overflow-x:hidden}
 @media(max-width:640px){h1{font-size:44px!important}h2{font-size:34px!important}.cards{grid-template-columns:1fr!important}section{padding-left:20px!important;padding-right:20px!important}}
 article{transition:transform .25s ease,border-color .25s ease}article:hover{transform:translateY(-4px)}
 @media(prefers-reduced-motion:reduce){article{transition:none}article:hover{transform:none}}
+::selection{background:#ff7a1a;color:#fff}
